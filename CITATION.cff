@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper below."
+title: "LIFELINE: simulation code and results"
+type: software
+version: lifeline-v1
+date-released: 2026-12-30
+license: MIT
+repository-code: "https://github.com/YashwardhanRaut/Lifeline"
+authors:
+  - family-names: Raut
+    given-names: Yashwardhan Manoj
+    affiliation: "Department of Computer Science and Engineering, Indian Institute of Technology Indore"
+  - family-names: Mazumdar
+    given-names: Subhra
+    affiliation: "Department of Computer Science and Engineering, Indian Institute of Technology Indore"
+keywords:
+  - payment channel networks
+  - Lightning Network
+  - channel augmentation
+  - access liquidity
+preferred-citation:
+  type: article
+  title: "LIFELINE: Budgeted Channel Augmentation for Access Liquidity in Payment Channel Networks"
+  authors:
+    - family-names: Raut
+      given-names: Yashwardhan Manoj
+    - family-names: Mazumdar
+      given-names: Subhra
+  journal: "IEEE Transactions on Network Science and Engineering"
+  status: submitted
+  year: 2026
