@@ -1,0 +1,46 @@
+seeds per snapshot: {'2023-11-25': 5, '2024-11-25': 5, '2025-11-25': 5, '2026-11-15': 5}
+                         comparison             measure   mean     lo     hi  wilcoxon_p  years_positive                        per_year       role   holm_p
+                 hybrid - c1_splice             success   0.30  -0.55   1.14    0.034872               3         +0.73 +0.40 -0.48 +0.53    primary 0.034872
+                  hybrid - adaptive             success  -0.53  -0.88  -0.18    0.000103               0         -0.37 -0.33 -0.80 -0.63    primary 0.000206
+                  hybrid - adaptive resilience neighbor  72.85  67.61  78.08    0.000002               4     +71.23 +76.60 +69.18 +74.38    primary 0.000006
+         adaptive_random - adaptive             success  -0.10  -0.40   0.21    0.285865               1         +0.10 -0.06 -0.36 -0.05  secondary      NaN
+      c3_random_partner - c1_splice             success   0.48  -0.59   1.56    0.008484               3         +1.25 +0.38 -0.37 +0.68  secondary      NaN
+       c3_random_partner - adaptive             success  -0.34  -0.92   0.23    0.004274               1         +0.16 -0.36 -0.69 -0.48  secondary      NaN
+               lifeline - c1_splice             success  -0.32  -0.70   0.05    0.004543               1         +0.03 -0.45 -0.45 -0.42  secondary      NaN
+               adaptive - c1_splice             success   0.83   0.21   1.45    0.000130               4         +1.10 +0.73 +0.32 +1.16  secondary      NaN
+                adaptive - lifeline             success   1.15   0.62   1.69    0.000088               4         +1.07 +1.18 +0.77 +1.58  secondary      NaN
+        adaptive_random - c1_splice             success   0.73  -0.17   1.63    0.000293               3         +1.19 +0.67 -0.04 +1.11  secondary      NaN
+                  hybrid - lifeline             success   0.62  -0.08   1.32    0.000338               3         +0.70 +0.86 -0.02 +0.95  secondary      NaN
+         hybrid - c3_random_partner             success  -0.19  -0.56   0.19    0.023845               1         -0.52 +0.03 -0.10 -0.15  secondary      NaN
+     target_pairs - c2_random_pairs             success   1.07   0.13   2.00    0.000132               4         +1.72 +0.92 +0.34 +1.28  secondary      NaN
+         c2_random_pairs - lifeline             success  -0.70  -0.87  -0.53    0.000155               0         -0.78 -0.63 -0.58 -0.79  secondary      NaN
+c3_random_partner - c2_random_pairs             success   1.51   0.53   2.48    0.000088               4         +2.01 +1.46 +0.66 +1.89  secondary      NaN
+        c1_splice - c2_random_pairs             success   1.02   0.72   1.33    0.000088               4         +0.76 +1.08 +1.03 +1.21  secondary      NaN
+         lifeline - c2_random_pairs             success   0.70   0.53   0.87    0.000155               4         +0.78 +0.63 +0.58 +0.79  secondary      NaN
+            target_pairs - lifeline             success   0.37  -0.41   1.15    0.015231               3         +0.94 +0.29 -0.24 +0.49  secondary      NaN
+               adaptive - c1_splice resilience neighbor  25.26  19.91  30.61    0.000002               4     +28.19 +21.83 +28.09 +22.91 resilience      NaN
+        adaptive_random - c1_splice resilience neighbor  28.27  22.73  33.80    0.000002               4     +32.36 +24.40 +29.66 +26.65 resilience      NaN
+      c3_random_partner - c1_splice resilience neighbor  98.25  96.41 100.10    0.000002               4     +99.65 +98.73 +97.09 +97.54 resilience      NaN
+               lifeline - c1_splice resilience neighbor 100.00 100.00 100.00    0.000008               4 +100.00 +100.00 +100.00 +100.00 resilience      NaN
+                 hybrid - c1_splice    resilience top25  33.90  22.71  45.08    0.000002               4     +24.30 +33.71 +36.76 +40.82 resilience      NaN
+               adaptive - c1_splice    resilience top25   6.09   0.46  11.73    0.000002               4        +4.20 +4.34 +11.40 +4.44 resilience      NaN
+        adaptive_random - c1_splice    resilience top25   6.34   3.88   8.81    0.000002               4         +5.54 +5.07 +8.56 +6.21 resilience      NaN
+      c3_random_partner - c1_splice    resilience top25  33.92  22.98  44.86    0.000002               4     +24.47 +33.82 +36.82 +40.56 resilience      NaN
+               lifeline - c1_splice    resilience top25  36.29  19.50  53.07    0.000002               4     +21.47 +36.11 +44.66 +42.91 resilience      NaN
+                 hybrid - c1_splice   resilience rand10   9.06   6.42  11.69    0.000002               4        +8.58 +7.87 +8.28 +11.51 resilience      NaN
+               adaptive - c1_splice   resilience rand10   3.92   3.08   4.77    0.000002               4         +4.12 +3.89 +3.21 +4.47 resilience      NaN
+        adaptive_random - c1_splice   resilience rand10   4.00   3.03   4.96    0.000002               4         +4.19 +3.93 +3.20 +4.66 resilience      NaN
+      c3_random_partner - c1_splice   resilience rand10   9.10   6.19  12.02    0.000002               4        +8.61 +7.70 +8.31 +11.79 resilience      NaN
+               lifeline - c1_splice   resilience rand10   9.20   6.33  12.06    0.000002               4        +8.59 +7.74 +8.64 +11.83 resilience      NaN
+     target_pairs - c2_random_pairs   success at n=1000   0.83  -0.68   2.34         NaN               3         +2.04 +0.80 -0.28 +0.76    fixed_n      NaN
+     target_pairs - c2_random_pairs   success at n=2000   1.06   0.11   2.01         NaN               4         +1.72 +0.92 +0.31 +1.28    fixed_n      NaN
+     target_pairs - c2_random_pairs   success at n=4000   1.08  -0.33   2.49         NaN               3               +1.64 +1.10 +0.50    fixed_n      NaN
+              arm  success  success_lo  success_hi  gain_over_base               nstar  resil_neighbor  resil_top10  resil_top25  resil_top100  resil_rand10
+        c1_splice    53.89       34.67       73.10            7.98 2000 2000 4000 2000             0.0         63.2         55.0          42.3          89.8
+         adaptive    54.71       35.06       74.37            8.81 2000 2000 2000 2000            25.3         69.4         61.1          44.7          93.7
+  adaptive_random    54.62       34.67       74.56            8.72 2000 2000 4000 2000            28.3         69.2         61.4          49.0          93.8
+           hybrid    54.18       34.24       74.13            8.28 2000 2000 2000 2000            98.1         92.9         88.9          79.9          98.9
+c3_random_partner    54.37       34.15       74.59            8.47 2000 2000 2000 2000            98.3         93.1         88.9          80.0          98.9
+         lifeline    53.56       34.02       73.10            7.66 1000 2000 2000 2000           100.0         97.4         91.3          56.0          99.0
+     target_pairs    53.93       33.65       74.21            8.03 2000 2000 4000 2000             NaN          NaN          NaN           NaN           NaN
+  c2_random_pairs    52.86       33.44       72.29            6.96 2000 2000 2000 2000             NaN          NaN          NaN           NaN           NaN

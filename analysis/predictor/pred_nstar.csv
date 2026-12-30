@@ -1,0 +1,13 @@
+year,arm,pred_nstar,obs_nstar
+2023,c1_splice,2000,2000
+2023,lifeline,2000,1000
+2023,adaptive,2000,2000
+2024,c1_splice,2000,2000
+2024,lifeline,2000,2000
+2024,adaptive,2000,2000
+2025,c1_splice,2000,2000
+2025,lifeline,2000,2000
+2025,adaptive,2000,2000
+2026,c1_splice,4000,4000
+2026,lifeline,2000,2000
+2026,adaptive,2000,2000

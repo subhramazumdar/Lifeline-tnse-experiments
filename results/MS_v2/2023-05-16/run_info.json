@@ -1,0 +1,57 @@
+{
+ "config": {
+  "description": "Fresh-seed test (plan results/MS_v2_plan.md, 29 Dec 2026): Hybrid (f = 1/8, chosen on 2020), Adaptive-random and the main arms on seeds 111-120",
+  "budget_sat": 600000000,
+  "main_rule": "eigenvector",
+  "require_policy": true,
+  "n_grid": [
+   1000,
+   2000,
+   4000
+  ],
+  "arms": [
+   "lifeline",
+   "c1_splice",
+   "c3_random_partner",
+   "adaptive",
+   "adaptive_random",
+   "hybrid"
+  ],
+  "rules_n": [],
+  "rules": [],
+  "seeds": [
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119,
+   120
+  ],
+  "conditions": [
+   {
+    "cid": 1,
+    "name": "tx5k_a250k",
+    "n_tx": 5000,
+    "a_max": 250000
+   }
+  ],
+  "references": false,
+  "prop5_dump": false,
+  "dump_channels": true,
+  "hybrid_share": 0.125,
+  "snapshot_name": "gossip.json"
+ },
+ "snapshot": {
+  "nodes": 14894,
+  "channels": 63861,
+  "raw_channels": 68315,
+  "capacity_btc": 5295.3734919,
+  "degree1_nodes": 6476,
+  "degree1_share": 0.4348059621324023
+ },
+ "snapshot_path": "<snapshots>/redl/raw2023/2023-05-16/gossip.json"
+}

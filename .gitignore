@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Snapshot graphs are not distributed with the repository (see SNAPSHOTS.md)
+data/
+snapshots/
+*.parquet
+*.json.zst
+*.tar.gz
+LN_*.json
+
+# Editors and systems
+.DS_Store
+.idea/
+.vscode/

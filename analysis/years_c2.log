@@ -1,0 +1,99 @@
+Base identical on all 120 (snapshot, seed) pairs of the C2 runs
+C2 n* by year: {'2023': 2000, '2024': 2000, '2025': 2000, '2026': 2000}
+C2 n* by snapshot: {'2023-05-16': 2000, '2023-08-10': 2000, '2023-11-25': 2000, '2024-01-02': 2000, '2024-03-16': 2000, '2024-11-25': 2000, '2025-01-16': 2000, '2025-05-25': 2000, '2025-11-25': 4000, '2026-01-15': 2000, '2026-05-25': 4000, '2026-11-15': 2000}
+  level    year                          comparison    n_x    n_z  mean    lo    hi  min_over_snapshots  max_over_snapshots   wilcoxon_p  years_positive  snapshots_positive  snapshots
+   year    2023          lifeline - c2_random_pairs 1000.0 2000.0  0.83  0.67  0.98                0.40                1.19          NaN             NaN                 NaN        NaN
+   year    2024          lifeline - c2_random_pairs 2000.0 2000.0  0.71  0.47  0.95                0.60                0.98          NaN             NaN                 NaN        NaN
+   year    2025          lifeline - c2_random_pairs 2000.0 2000.0  0.54  0.34  0.74                0.38                0.69          NaN             NaN                 NaN        NaN
+   year    2026          lifeline - c2_random_pairs 2000.0 2000.0  0.61  0.39  0.82                0.54                0.62          NaN             NaN                 NaN        NaN
+ pooled 4 years          lifeline - c2_random_pairs    NaN    NaN  0.67  0.47  0.87                0.38                1.19 1.818989e-12             4.0                12.0       12.0
+   year    2023         c1_splice - c2_random_pairs 2000.0 2000.0  1.25  1.11  1.39                1.04                1.46          NaN             NaN                 NaN        NaN
+   year    2024         c1_splice - c2_random_pairs 2000.0 2000.0  1.01  0.70  1.32                0.98                1.02          NaN             NaN                 NaN        NaN
+   year    2025         c1_splice - c2_random_pairs 2000.0 2000.0  0.88  0.71  1.05                0.69                1.10          NaN             NaN                 NaN        NaN
+   year    2026         c1_splice - c2_random_pairs 4000.0 2000.0  1.23  1.01  1.44                1.03                1.39          NaN             NaN                 NaN        NaN
+ pooled 4 years         c1_splice - c2_random_pairs    NaN    NaN  1.09  0.81  1.38                0.69                1.46 3.568126e-08             4.0                12.0       12.0
+   year    2023 c3_random_partner - c2_random_pairs 2000.0 2000.0  1.72  1.58  1.86                0.82                2.26          NaN             NaN                 NaN        NaN
+   year    2024 c3_random_partner - c2_random_pairs 2000.0 2000.0  1.82  1.68  1.97                1.25                2.16          NaN             NaN                 NaN        NaN
+   year    2025 c3_random_partner - c2_random_pairs 2000.0 2000.0  0.99  0.73  1.25                0.58                1.32          NaN             NaN                 NaN        NaN
+   year    2026 c3_random_partner - c2_random_pairs 2000.0 2000.0  0.97  0.75  1.19                0.66                1.59          NaN             NaN                 NaN        NaN
+ pooled 4 years c3_random_partner - c2_random_pairs    NaN    NaN  1.38  0.65  2.11                0.58                2.26 3.568126e-08             4.0                12.0       12.0
+   year    2023          adaptive - c2_random_pairs 2000.0 2000.0  1.90  1.74  2.06                1.47                2.12          NaN             NaN                 NaN        NaN
+   year    2024          adaptive - c2_random_pairs 2000.0 2000.0  1.88  1.61  2.14                1.69                2.03          NaN             NaN                 NaN        NaN
+   year    2025          adaptive - c2_random_pairs 2000.0 2000.0  1.60  1.41  1.80                1.38                1.86          NaN             NaN                 NaN        NaN
+   year    2026          adaptive - c2_random_pairs 2000.0 2000.0  1.78  1.53  2.04                1.50                2.31          NaN             NaN                 NaN        NaN
+ pooled 4 years          adaptive - c2_random_pairs    NaN    NaN  1.79  1.58  2.00                1.38                2.31 3.568126e-08             4.0                12.0       12.0
+   year    2023              c2_random_pairs - base 2000.0    0.0  5.50  5.35  5.65                4.28                6.29          NaN             NaN                 NaN        NaN
+   year    2024              c2_random_pairs - base 2000.0    0.0  6.28  6.03  6.53                5.71                6.80          NaN             NaN                 NaN        NaN
+   year    2025              c2_random_pairs - base 2000.0    0.0  6.24  6.14  6.34                5.93                6.57          NaN             NaN                 NaN        NaN
+   year    2026              c2_random_pairs - base 2000.0    0.0  7.32  7.14  7.51                6.32                9.39          NaN             NaN                 NaN        NaN
+ pooled 4 years              c2_random_pairs - base    NaN    NaN  6.33  5.14  7.53                4.28                9.39 1.818989e-12             4.0                12.0       12.0
+   year    2023                    c1_splice - base 2000.0    0.0  6.75  6.57  6.93                5.74                7.33          NaN             NaN                 NaN        NaN
+   year    2024                    c1_splice - base 2000.0    0.0  7.29  7.15  7.42                6.73                7.78          NaN             NaN                 NaN        NaN
+   year    2025                    c1_splice - base 2000.0    0.0  7.12  6.97  7.27                6.93                7.36          NaN             NaN                 NaN        NaN
+   year    2026                    c1_splice - base 4000.0    0.0  8.55  8.38  8.72                7.59               10.42          NaN             NaN                 NaN        NaN
+ pooled 4 years                    c1_splice - base    NaN    NaN  7.43  6.18  8.67                5.74               10.42 3.566865e-08             4.0                12.0       12.0
+   year    2023                     lifeline - base 1000.0    0.0  6.33  6.15  6.50                4.68                7.46          NaN             NaN                 NaN        NaN
+   year    2024                     lifeline - base 2000.0    0.0  6.99  6.87  7.11                6.30                7.68          NaN             NaN                 NaN        NaN
+   year    2025                     lifeline - base 2000.0    0.0  6.78  6.64  6.92                6.62                6.95          NaN             NaN                 NaN        NaN
+   year    2026                     lifeline - base 2000.0    0.0  7.93  7.80  8.06                6.92                9.93          NaN             NaN                 NaN        NaN
+ pooled 4 years                     lifeline - base    NaN    NaN  7.01  5.93  8.08                4.68                9.93 3.568126e-08             4.0                12.0       12.0
+fixed_n    2023          lifeline - c2_random_pairs  500.0  500.0  1.07  0.84  1.30                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2023         c1_splice - c2_random_pairs  500.0  500.0  0.43  0.21  0.65                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2023 c3_random_partner - c2_random_pairs  500.0  500.0  1.12  0.86  1.37                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2023          lifeline - c2_random_pairs 1000.0 1000.0  1.42  1.17  1.67                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2023         c1_splice - c2_random_pairs 1000.0 1000.0  0.51  0.32  0.69                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2023 c3_random_partner - c2_random_pairs 1000.0 1000.0  1.84  1.63  2.05                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2023          lifeline - c2_random_pairs 2000.0 2000.0  0.79  0.64  0.95                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2023         c1_splice - c2_random_pairs 2000.0 2000.0  1.25  1.11  1.39                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2023 c3_random_partner - c2_random_pairs 2000.0 2000.0  1.72  1.58  1.86                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2023          lifeline - c2_random_pairs 4000.0 4000.0 -0.26 -0.36 -0.17                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2023         c1_splice - c2_random_pairs 4000.0 4000.0  1.69  1.58  1.79                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2023 c3_random_partner - c2_random_pairs 4000.0 4000.0  0.74  0.64  0.84                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2023          lifeline - c2_random_pairs 6400.0 6400.0 -0.03 -0.11  0.06                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2023         c1_splice - c2_random_pairs 6400.0 6400.0  2.38  2.22  2.54                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2023 c3_random_partner - c2_random_pairs 6400.0 6400.0  0.50  0.43  0.56                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2024          lifeline - c2_random_pairs  500.0  500.0  1.14  0.94  1.34                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2024         c1_splice - c2_random_pairs  500.0  500.0  0.34  0.15  0.52                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2024 c3_random_partner - c2_random_pairs  500.0  500.0  1.20  1.02  1.37                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2024          lifeline - c2_random_pairs 1000.0 1000.0  1.27  0.99  1.54                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2024         c1_splice - c2_random_pairs 1000.0 1000.0  0.15 -0.13  0.43                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2024 c3_random_partner - c2_random_pairs 1000.0 1000.0  1.71  1.47  1.94                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2024          lifeline - c2_random_pairs 2000.0 2000.0  0.71  0.47  0.95                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2024         c1_splice - c2_random_pairs 2000.0 2000.0  1.01  0.70  1.32                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2024 c3_random_partner - c2_random_pairs 2000.0 2000.0  1.82  1.68  1.97                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2024          lifeline - c2_random_pairs 4000.0 4000.0 -0.31 -0.45 -0.16                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2024         c1_splice - c2_random_pairs 4000.0 4000.0  1.53  1.39  1.66                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2024 c3_random_partner - c2_random_pairs 4000.0 4000.0  0.81  0.64  0.97                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2024          lifeline - c2_random_pairs 6400.0 6400.0 -0.06 -0.13  0.01                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2024         c1_splice - c2_random_pairs 6400.0 6400.0  2.35  2.23  2.46                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2024 c3_random_partner - c2_random_pairs 6400.0 6400.0  0.51  0.43  0.58                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2025          lifeline - c2_random_pairs  500.0  500.0  0.75  0.60  0.89                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2025         c1_splice - c2_random_pairs  500.0  500.0  0.18  0.05  0.31                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2025 c3_random_partner - c2_random_pairs  500.0  500.0  0.40  0.29  0.51                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2025          lifeline - c2_random_pairs 1000.0 1000.0  0.94  0.72  1.15                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2025         c1_splice - c2_random_pairs 1000.0 1000.0  0.12 -0.11  0.35                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2025 c3_random_partner - c2_random_pairs 1000.0 1000.0  0.76  0.54  0.98                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2025          lifeline - c2_random_pairs 2000.0 2000.0  0.54  0.34  0.74                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2025         c1_splice - c2_random_pairs 2000.0 2000.0  0.88  0.71  1.05                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2025 c3_random_partner - c2_random_pairs 2000.0 2000.0  0.99  0.73  1.25                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2025          lifeline - c2_random_pairs 4000.0 4000.0 -0.52 -0.67 -0.38                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2025         c1_splice - c2_random_pairs 4000.0 4000.0  1.22  1.12  1.33                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2025 c3_random_partner - c2_random_pairs 4000.0 4000.0  0.68  0.58  0.77                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2025          lifeline - c2_random_pairs 6400.0 6400.0 -0.37 -0.52 -0.22                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2025         c1_splice - c2_random_pairs 6400.0 6400.0  2.01  1.79  2.23                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2025 c3_random_partner - c2_random_pairs 6400.0 6400.0  0.55  0.41  0.69                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2026          lifeline - c2_random_pairs  500.0  500.0  0.89  0.74  1.04                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2026         c1_splice - c2_random_pairs  500.0  500.0  0.40  0.25  0.55                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2026 c3_random_partner - c2_random_pairs  500.0  500.0  0.31  0.12  0.50                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2026          lifeline - c2_random_pairs 1000.0 1000.0  1.02  0.76  1.28                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2026         c1_splice - c2_random_pairs 1000.0 1000.0  0.35  0.11  0.58                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2026 c3_random_partner - c2_random_pairs 1000.0 1000.0  0.57  0.36  0.78                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2026          lifeline - c2_random_pairs 2000.0 2000.0  0.61  0.39  0.82                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2026         c1_splice - c2_random_pairs 2000.0 2000.0  1.09  0.81  1.37                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2026 c3_random_partner - c2_random_pairs 2000.0 2000.0  0.97  0.75  1.19                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2026          lifeline - c2_random_pairs 4000.0 4000.0 -0.34 -0.56 -0.13                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2026         c1_splice - c2_random_pairs 4000.0 4000.0  1.75  1.48  2.01                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2026 c3_random_partner - c2_random_pairs 4000.0 4000.0  0.80  0.59  1.00                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2026          lifeline - c2_random_pairs 6400.0 6400.0 -0.13 -0.23 -0.03                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2026         c1_splice - c2_random_pairs 6400.0 6400.0  2.75  2.60  2.90                 NaN                 NaN          NaN             NaN                 NaN        NaN
+fixed_n    2026 c3_random_partner - c2_random_pairs 6400.0 6400.0  0.79  0.71  0.88                 NaN                 NaN          NaN             NaN                 NaN        NaN

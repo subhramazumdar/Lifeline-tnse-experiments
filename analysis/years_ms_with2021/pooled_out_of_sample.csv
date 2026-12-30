@@ -1,0 +1,11 @@
+comparison,tag,snapshots,mean_pp,lo_over_snapshots,hi_over_snapshots,wilcoxon_p_all_pairs,n_pairs,snapshots_where_positive,holm_p
+lifeline - triangle,P1,5,0.62,0.3,0.93,7.548390027588035e-10,50,5,1.509678005517607e-09
+adaptive - c1_splice,P2,5,0.54,0.07,1.01,2.3080204414327454e-11,50,4,6.924061324298236e-11
+lifeline - c1_splice,P3,5,-0.58,-1.04,-0.11,1.1090503847150325e-09,50,0,1.509678005517607e-09
+lifeline - c3_random_partner,S,5,-0.59,-1.09,-0.1,8.027470819789997e-10,50,0,
+adaptive - lifeline,S,5,1.11,1.05,1.18,7.543270531852816e-10,50,5,
+triangle - c1_splice,S,5,-1.19,-1.37,-1.01,7.541564726440781e-10,50,0,
+c1_splice - base,S,5,7.25,6.29,8.22,7.553512643873762e-10,50,5,
+lifeline - base,S,5,6.68,5.51,7.85,7.555220876380673e-10,50,5,
+triangle - base,S,5,6.06,5.07,7.05,7.551804758280675e-10,50,5,
+adaptive - base,S,5,7.79,6.58,9.0,1.7763568394002505e-15,50,5,

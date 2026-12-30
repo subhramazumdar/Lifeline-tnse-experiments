@@ -1,0 +1,35 @@
+snapshot {'nodes': 7497, 'channels': 33424, 'raw_channels': 37097, 'capacity_btc': 1099.91135117, 'degree1_nodes': 2872, 'degree1_share': 0.38308656796051754}  prep 2.8s
+30 tasks to run
+done tx5k_a250k_s1 139.5s
+done tx5k_a250k_s2 246.0s
+done tx5k_a250k_s3 142.9s
+done tx5k_a250k_s4 151.4s
+done tx5k_a250k_s5 159.0s
+done tx5k_a250k_s7 166.0s
+done tx5k_a250k_s6 231.4s
+done tx5k_a250k_s9 155.2s
+done tx5k_a250k_s8 249.8s
+done tx5k_a250k_s10 191.9s
+done tx10k_a250k_s1 430.6s
+done tx10k_a250k_s2 312.4s
+snapshot {'nodes': 7497, 'channels': 33424, 'raw_channels': 37097, 'capacity_btc': 1099.91135117, 'degree1_nodes': 2872, 'degree1_share': 0.38308656796051754}  prep 0.6s
+18 tasks to run
+done tx10k_a250k_s4 311.1s
+done tx10k_a250k_s3 311.6s
+done tx10k_a250k_s6 291.8s
+done tx10k_a250k_s5 302.4s
+done tx10k_a250k_s7 324.8s
+done tx10k_a250k_s8 392.7s
+done tx10k_a250k_s9 309.1s
+done tx10k_a250k_s10 325.6s
+done tx5k_a500k_s1 148.8s
+done tx5k_a500k_s2 101.6s
+done tx5k_a500k_s3 123.2s
+done tx5k_a500k_s4 113.9s
+done tx5k_a500k_s5 98.7s
+done tx5k_a500k_s6 113.0s
+done tx5k_a500k_s7 94.2s
+done tx5k_a500k_s8 92.1s
+done tx5k_a500k_s10 97.5s
+done tx5k_a500k_s9 189.1s
+all done in 1891.9s

@@ -1,0 +1,41 @@
+{
+ "description": "Budget sensitivity: B = 2 BTC; Lifeline, C1, C3",
+ "budget_sat": 200000000,
+ "main_rule": "eigenvector",
+ "n_grid": [
+  50,
+  100,
+  200,
+  400,
+  700,
+  1000,
+  1500,
+  2200,
+  3200
+ ],
+ "arms": [
+  "lifeline",
+  "c1_splice",
+  "c3_random_partner"
+ ],
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "conditions": [
+  {
+   "cid": 1,
+   "name": "tx5k_a250k",
+   "n_tx": 5000,
+   "a_max": 250000
+  }
+ ]
+}

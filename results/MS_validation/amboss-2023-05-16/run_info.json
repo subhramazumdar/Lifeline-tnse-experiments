@@ -1,0 +1,61 @@
+{
+ "config": {
+  "description": "Multi-snapshot study (pre-specified 28 Dec 2026, see results/MS_prereg.md): same design on every snapshot",
+  "budget_sat": 600000000,
+  "main_rule": "eigenvector",
+  "require_policy": true,
+  "n_grid": [
+   500,
+   1000,
+   2000,
+   4000,
+   6400
+  ],
+  "arms": [
+   "lifeline",
+   "c1_splice",
+   "c3_random_partner",
+   "adaptive"
+  ],
+  "rules_n": [
+   500,
+   1000,
+   2000,
+   4000,
+   6400
+  ],
+  "rules": [
+   "triangle"
+  ],
+  "seeds": [
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110
+  ],
+  "conditions": [
+   {
+    "cid": 1,
+    "name": "tx5k_a250k",
+    "n_tx": 5000,
+    "a_max": 250000
+   }
+  ],
+  "snapshot_name": "LN_amboss_2023-05-16.json"
+ },
+ "snapshot": {
+  "nodes": 14126,
+  "channels": 53343,
+  "raw_channels": 53343,
+  "capacity_btc": 2108.76221895,
+  "degree1_nodes": 5820,
+  "degree1_share": 0.4120062296474586
+ },
+ "snapshot_path": "<snapshots>/LN_amboss_2023-05-16.json"
+}

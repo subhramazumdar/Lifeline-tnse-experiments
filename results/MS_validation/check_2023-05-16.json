@@ -1,0 +1,67 @@
+{
+ "rule_holds": false,
+ "rows": [
+  {
+   "quantity": "P1",
+   "full": 0.16,
+   "amboss": 0.97,
+   "same_sign": true,
+   "within_1pp": true,
+   "counts": true
+  },
+  {
+   "quantity": "P3",
+   "full": -1.06,
+   "amboss": 0.35,
+   "same_sign": false,
+   "within_1pp": false,
+   "counts": true
+  },
+  {
+   "quantity": "L-C1 n=500",
+   "full": 0.14,
+   "amboss": 0.73,
+   "same_sign": true,
+   "within_1pp": true,
+   "counts": true
+  },
+  {
+   "quantity": "L-C1 n=1000",
+   "full": 0.21,
+   "amboss": 1.17,
+   "same_sign": true,
+   "within_1pp": true,
+   "counts": true
+  },
+  {
+   "quantity": "L-C1 n=2000",
+   "full": -1.06,
+   "amboss": 0.35,
+   "same_sign": false,
+   "within_1pp": false,
+   "counts": true
+  },
+  {
+   "quantity": "L-C1 n=4000",
+   "full": -2.04,
+   "amboss": -0.99,
+   "same_sign": true,
+   "within_1pp": false,
+   "counts": true
+  },
+  {
+   "quantity": "L-C1 n=6400",
+   "full": -2.71,
+   "amboss": -1.59,
+   "same_sign": true,
+   "within_1pp": false,
+   "counts": true
+  },
+  {
+   "quantity": "Base",
+   "full": 48.48,
+   "amboss": 48.18,
+   "counts": false
+  }
+ ]
+}

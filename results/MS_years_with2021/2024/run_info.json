@@ -1,0 +1,97 @@
+{
+ "config": {
+  "description": "Multi-snapshot study (pre-specified 28 Dec 2026, see results/MS_prereg.md): same design on every snapshot",
+  "budget_sat": 600000000,
+  "main_rule": "eigenvector",
+  "require_policy": true,
+  "n_grid": [
+   500,
+   1000,
+   2000,
+   4000,
+   6400
+  ],
+  "arms": [
+   "lifeline",
+   "c1_splice",
+   "c3_random_partner",
+   "adaptive"
+  ],
+  "rules_n": [
+   500,
+   1000,
+   2000,
+   4000,
+   6400
+  ],
+  "rules": [
+   "triangle"
+  ],
+  "seeds": [
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110
+  ],
+  "conditions": [
+   {
+    "cid": 1,
+    "name": "tx5k_a250k",
+    "n_tx": 5000,
+    "a_max": 250000
+   }
+  ],
+  "snapshot_name": "LN_bdl_2024-01-02.json"
+ },
+ "snapshot": {
+  "nodes": 9457,
+  "channels": 39239,
+  "raw_channels": 42194.666666666664,
+  "capacity_btc": 4579.684290223333,
+  "degree1_nodes": 4119,
+  "degree1_share": 0.4274314457455634,
+  "members": [
+   "2024-01-02",
+   "2024-03-16",
+   "2024-11-25"
+  ],
+  "per_member": {
+   "2024-01-02": {
+    "nodes": 8520,
+    "channels": 39232,
+    "raw_channels": 42174,
+    "capacity_btc": 4369.09589585,
+    "degree1_nodes": 3293,
+    "degree1_share": 0.3865023474178404
+   },
+   "2024-03-16": {
+    "nodes": 8137,
+    "channels": 35691,
+    "raw_channels": 38203,
+    "capacity_btc": 4090.28559229,
+    "degree1_nodes": 3248,
+    "degree1_share": 0.39916431117119333
+   },
+   "2024-11-25": {
+    "nodes": 11713,
+    "channels": 42794,
+    "raw_channels": 46207,
+    "capacity_btc": 5279.67138253,
+    "degree1_nodes": 5817,
+    "degree1_share": 0.49662767864765645
+   }
+  }
+ },
+ "members": [
+  "2024-01-02",
+  "2024-03-16",
+  "2024-11-25"
+ ],
+ "note": "year means of the member snapshots; built by scripts/build_years.py"
+}

@@ -1,0 +1,52 @@
+{
+ "config": {
+  "description": "Add-on to MS.json (28 Dec 2026, after the main results, at Reviewer 2's request R2.2): the random-pair control C2 on the same snapshots, seeds, n grid, budget and workloads; Base is recomputed and must equal MS.json's",
+  "budget_sat": 600000000,
+  "main_rule": "eigenvector",
+  "require_policy": true,
+  "n_grid": [
+   500,
+   1000,
+   2000,
+   4000,
+   6400
+  ],
+  "arms": [
+   "c2_random_pairs"
+  ],
+  "rules_n": [],
+  "rules": [],
+  "seeds": [
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110
+  ],
+  "conditions": [
+   {
+    "cid": 1,
+    "name": "tx5k_a250k",
+    "n_tx": 5000,
+    "a_max": 250000
+   }
+  ],
+  "references": false,
+  "prop5_dump": false,
+  "snapshot_name": "LN_bdl_2024-01-02.json"
+ },
+ "snapshot": {
+  "nodes": 8520,
+  "channels": 39232,
+  "raw_channels": 42174,
+  "capacity_btc": 4369.09589585,
+  "degree1_nodes": 3293,
+  "degree1_share": 0.3865023474178404
+ },
+ "snapshot_path": "<snapshots>/LN_bdl_2024-01-02.json"
+}

@@ -1,0 +1,5 @@
+a_max,adaptive_share_new,amount,arm,cond,endpoints,fail_access,fail_access_receiver,fail_access_sender,fail_transit,frac_new_transit,frac_new_used,n,n_tx,new_channels,partner_rev_msat_mean,partner_rev_msat_median,prior,rule,seed,snapshot,success,success_leafdst,success_leafsrc,success_router
+250000,,uniform,base,tx5k_a250k,uniform,0.5568,0.211,0.3458,0.008,,,0,5000,,,,profiles,,103,LN_2020.09.21-08.00.01.json,0.4352,0.33736884584342214,0.2696747114375656,0.6706199460916442
+250000,0.221,uniform,hybrid,tx5k_a250k,uniform,0.4404,0.1828,0.2576,0.0216,0.059,0.381,1000,5000,1000,314.331622,0.0,profiles,random,103,LN_2020.09.21-08.00.01.json,0.538,0.4600484261501211,0.39716684155299053,0.7347708894878706
+250000,0.2015,uniform,hybrid,tx5k_a250k,uniform,0.4442,0.1762,0.268,0.0152,0.052,0.256,2000,5000,2000,272.3456025,0.0,profiles,random,103,LN_2020.09.21-08.00.01.json,0.5406,0.46246973365617433,0.41133263378803775,0.7256064690026954
+250000,0.183,uniform,hybrid,tx5k_a250k,uniform,0.4766,0.184,0.2926,0.0098,0.027,0.1245,4000,5000,4000,94.82541025,0.0,profiles,random,103,LN_2020.09.21-08.00.01.json,0.5136,0.43099273607748184,0.3777544596012592,0.708355795148248

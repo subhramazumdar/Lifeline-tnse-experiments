@@ -1,0 +1,48 @@
+{
+ "config": {
+  "description": "Add-on to MS_v2.json (29 Dec 2026, to complete Table XI): T2 and C2 with single paths, fresh seeds 111-115, one snapshot per year",
+  "budget_sat": 600000000,
+  "main_rule": "eigenvector",
+  "require_policy": true,
+  "n_grid": [
+   1000,
+   2000,
+   4000
+  ],
+  "arms": [
+   "target_pairs",
+   "c2_random_pairs"
+  ],
+  "rules_n": [],
+  "rules": [],
+  "seeds": [
+   111,
+   112,
+   113,
+   114,
+   115
+  ],
+  "conditions": [
+   {
+    "cid": 1,
+    "name": "tx5k_a250k",
+    "n_tx": 5000,
+    "a_max": 250000
+   }
+  ],
+  "references": false,
+  "prop5_dump": false,
+  "dump_channels": true,
+  "c2_in_loop_end": true,
+  "snapshot_name": "LN_bdl_2025-11-25.json"
+ },
+ "snapshot": {
+  "nodes": 11809,
+  "channels": 39422,
+  "raw_channels": 42038,
+  "capacity_btc": 4937.47051113,
+  "degree1_nodes": 6918,
+  "degree1_share": 0.5858243712422728
+ },
+ "snapshot_path": "<snapshots>/LN_bdl_2025-11-25.json"
+}

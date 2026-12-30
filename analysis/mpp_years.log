@@ -1,0 +1,79 @@
+ snapshot  nodes  channels  capacity_btc  degree1_share  seeds_done                 base  revive  ideal
+     2023  10680     48083   4537.373244       0.392194          10 59.51 [59.24, 59.78]     NaN    NaN
+     2024   9457     39239   4579.684290       0.427431          10 58.44 [58.13, 58.75]     NaN    NaN
+     2025  11319     39603   4787.070640       0.529887          10 42.58 [42.15, 43.01]     NaN    NaN
+     2026  10287     33796   4537.623883       0.580901          10 35.48 [35.09, 35.88]     NaN    NaN
+ snapshot                          arm  n_star              success
+     2023                     Lifeline    2000 67.27 [67.01, 67.53]
+     2023                  C1 (top-up)    2000 66.31 [66.07, 66.54]
+     2023          C3 (random partner)    4000 69.67 [69.42, 69.92]
+     2023           Adaptive (Prop. 3)    2000 67.38 [67.12, 67.64]
+     2023 Triangle (ProfitPilot-style)    2000 66.52 [66.29, 66.75]
+     2023            C2 (random pairs)    6400 68.86 [68.71, 69.02]
+     2023                       Hybrid    2000 67.82 [67.58, 68.05]
+     2023            T2 (target pairs)    4000 69.01 [68.80, 69.21]
+     2024                     Lifeline    2000 66.97 [66.61, 67.33]
+     2024                  C1 (top-up)    2000 65.72 [65.34, 66.10]
+     2024          C3 (random partner)    4000 69.61 [69.27, 69.95]
+     2024           Adaptive (Prop. 3)    2000 67.10 [66.74, 67.46]
+     2024 Triangle (ProfitPilot-style)    2000 65.98 [65.61, 66.34]
+     2024            C2 (random pairs)    6400 69.03 [68.79, 69.28]
+     2024                       Hybrid    2000 67.55 [67.17, 67.93]
+     2024            T2 (target pairs)    4000 68.96 [68.64, 69.29]
+     2025                     Lifeline    2000 50.69 [50.24, 51.14]
+     2025                  C1 (top-up)    2000 49.77 [49.33, 50.21]
+     2025          C3 (random partner)    6400 54.12 [53.64, 54.60]
+     2025           Adaptive (Prop. 3)    2000 50.83 [50.37, 51.29]
+     2025 Triangle (ProfitPilot-style)    2000 49.93 [49.49, 50.37]
+     2025            C2 (random pairs)    6400 53.62 [53.31, 53.94]
+     2025                       Hybrid    2000 51.05 [50.58, 51.51]
+     2025            T2 (target pairs)    4000 52.60 [52.18, 53.02]
+     2026                     Lifeline    2000 44.74 [44.38, 45.09]
+     2026                  C1 (top-up)    4000 44.14 [43.79, 44.48]
+     2026          C3 (random partner)    6400 49.17 [48.81, 49.53]
+     2026           Adaptive (Prop. 3)    4000 45.05 [44.73, 45.36]
+     2026 Triangle (ProfitPilot-style)    2000 44.08 [43.68, 44.48]
+     2026            C2 (random pairs)    6400 48.61 [48.24, 48.98]
+     2026                       Hybrid    2000 45.33 [44.95, 45.71]
+     2026            T2 (target pairs)    2000 45.28 [44.96, 45.61]
+          comparison tag snapshot  in_sample  partial  mean_pp   lo   hi  wilcoxon_p  n_pairs
+ lifeline - triangle  P1     2023      False    False     0.75 0.69 0.81       0.002       10
+ lifeline - triangle  P1     2024      False    False     1.00 0.95 1.04       0.002       10
+ lifeline - triangle  P1     2025      False    False     0.75 0.70 0.81       0.002       10
+ lifeline - triangle  P1     2026      False    False     0.66 0.58 0.73       0.002       10
+adaptive - c1_splice  P2     2023      False    False     1.08 0.98 1.17       0.002       10
+adaptive - c1_splice  P2     2024      False    False     1.38 1.30 1.46       0.002       10
+adaptive - c1_splice  P2     2025      False    False     1.05 0.97 1.13       0.002       10
+adaptive - c1_splice  P2     2026      False    False     0.91 0.84 0.99       0.002       10
+lifeline - c1_splice  P3     2023      False    False     0.96 0.87 1.06       0.002       10
+lifeline - c1_splice  P3     2024      False    False     1.26 1.18 1.33       0.002       10
+lifeline - c1_splice  P3     2025      False    False     0.91 0.83 0.99       0.002       10
+lifeline - c1_splice  P3     2026      False    False     0.60 0.47 0.72       0.002       10
+                         comparison tag  snapshots  mean_pp  lo_over_snapshots  hi_over_snapshots  wilcoxon_p_all_pairs  n_pairs  snapshots_where_positive       holm_p
+                lifeline - triangle  P1          4     0.79               0.56               1.02          3.559304e-08       40                         4 1.067791e-07
+               adaptive - c1_splice  P2          4     1.11               0.79               1.42          3.566865e-08       40                         4 1.067791e-07
+               lifeline - c1_splice  P3          4     0.93               0.50               1.36          3.568126e-08       40                         4 1.067791e-07
+       lifeline - c3_random_partner   S          4    -3.22              -4.69              -1.76          3.566865e-08       40                         0          NaN
+                adaptive - lifeline   S          4     0.17               0.02               0.32          5.574453e-08       40                         4          NaN
+               triangle - c1_splice   S          4     0.14              -0.08               0.37          4.644113e-05       40                         3          NaN
+                   c1_splice - base   S          4     7.48               6.20               8.77          3.568126e-08       40                         4          NaN
+                    lifeline - base   S          4     8.41               7.39               9.44          1.818989e-12       40                         4          NaN
+                    triangle - base   S          4     7.62               6.54               8.71          1.818989e-12       40                         4          NaN
+                    adaptive - base   S          4     8.59               7.43               9.74          3.565604e-08       40                         4          NaN
+         lifeline - c2_random_pairs   S          4    -2.62              -4.22              -1.01          1.818989e-12       40                         0          NaN
+        c1_splice - c2_random_pairs   S          4    -3.55              -4.85              -2.25          1.818989e-12       40                         0          NaN
+         adaptive - c2_random_pairs   S          4    -2.44              -3.92              -0.97          3.568126e-08       40                         0          NaN
+c3_random_partner - c2_random_pairs   S          4     0.61               0.39               0.82          3.848273e-08       40                         4          NaN
+             c2_random_pairs - base   S          4    11.03               8.53              13.53          1.818989e-12       40                         4          NaN
+                 hybrid - c1_splice   S          4     1.45               1.00               1.91          3.565604e-08       40                         4          NaN
+         hybrid - c3_random_partner   S          4    -2.71              -4.18              -1.23          3.568126e-08       40                         0          NaN
+                  hybrid - adaptive   S          4     0.35               0.17               0.52          7.305826e-08       40                         4          NaN
+                      hybrid - base   S          4     8.93               7.82              10.05          3.568126e-08       40                         4          NaN
+     target_pairs - c2_random_pairs   S          4    -1.07              -3.60               1.46          5.449730e-05       40                         1          NaN
+            target_pairs - lifeline   S          4     1.55               0.47               2.62          3.568126e-08       40                         4          NaN
+                target_pairs - base   S          4     9.96               9.27              10.65          1.818989e-12       40                         4          NaN
+ snapshot  triangle_partner_degree_median  triangle_targets_without_channel  adaptive_share_new
+     2023                     1580.666667                         40.666667            0.246000
+     2024                     1474.666667                         51.000000            0.242667
+     2025                     1898.666667                         52.666667            0.244167
+     2026                     1467.333333                         37.333333            0.154458

@@ -1,0 +1,13 @@
+{
+ "description": "Main comparison: arms over the n grid, eigenvector partner rule, B = 6 BTC",
+ "budget_sat": 600000000,
+ "main_rule": "eigenvector",
+ "n_grid": [50, 100, 200, 400, 700, 1000, 1500, 2200, 3200],
+ "arms": ["lifeline", "lifeline_revive", "c1_splice", "c2_random_pairs", "c3_random_partner", "oracle"],
+ "seeds": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+ "conditions": [
+  {"cid": 1, "name": "tx5k_a250k",  "n_tx": 5000,  "a_max": 250000},
+  {"cid": 2, "name": "tx10k_a250k", "n_tx": 10000, "a_max": 250000},
+  {"cid": 3, "name": "tx5k_a500k",  "n_tx": 5000,  "a_max": 500000}
+ ]
+}

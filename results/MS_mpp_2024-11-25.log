@@ -1,0 +1,60 @@
+snapshot {'nodes': 11713, 'channels': 42794, 'raw_channels': 46207, 'capacity_btc': 5279.67138253, 'degree1_nodes': 5817, 'degree1_share': 0.49662767864765645}  prep 4.6s
+5 tasks to run
+Process ForkPoolWorker-2:
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/local/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "scripts/run.py", line 34, in _task
+    rows, dump = run_replicate(G["pcn"], G["scores"], cond, seed, G["cfg"])
+                 ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "scripts/../lifeline/experiment.py", line 230, in run_replicate
+    g, b, info = lifeline_triangle(pcn, bal0, order[:n], scores["triangle_score"], c)
+                 ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "scripts/../lifeline/arms.py", line 114, in lifeline_triangle
+    if score[h] > best_s:
+       ^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 856, in next
+    item = self._items.popleft()
+IndexError: pop from an empty deque
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "scripts/run.py", line 84, in <module>
+    main()
+    ~~~~^^
+  File "scripts/run.py", line 78, in main
+    for tag, dt in pool.imap_unordered(_task, tasks):
+                   ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 861, in next
+    self._cond.wait(timeout)
+    ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/usr/local/lib/python3.13/threading.py", line 359, in wait
+    waiter.acquire()
+    ~~~~~~~~~~~~~~^^
+KeyboardInterrupt
+snapshot {'nodes': 11713, 'channels': 42794, 'raw_channels': 46207, 'capacity_btc': 5279.67138253, 'degree1_nodes': 5817, 'degree1_share': 0.49662767864765645}  prep 0.4s
+5 tasks to run
+done tx5k_a250k_mpp16_s101 321.9s
+done tx5k_a250k_mpp16_s102 326.5s
+done tx5k_a250k_mpp16_s104 302.5s
+done tx5k_a250k_mpp16_s103 307.8s
+done tx5k_a250k_mpp16_s105 284.3s
+all done in 913.8s
+snapshot {'nodes': 11713, 'channels': 42794, 'raw_channels': 46207, 'capacity_btc': 5279.67138253, 'degree1_nodes': 5817, 'degree1_share': 0.49662767864765645}  prep 0.5s
+5 tasks to run
+done tx5k_a250k_mpp16_s107 269.7s
+done tx5k_a250k_mpp16_s106 280.3s
+done tx5k_a250k_mpp16_s109 243.4s
+done tx5k_a250k_mpp16_s108 255.6s
+done tx5k_a250k_mpp16_s110 242.1s
+all done in 766.2s

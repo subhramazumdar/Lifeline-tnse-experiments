@@ -1,0 +1,16 @@
+snapshot {'nodes': 7542, 'channels': 24438, 'raw_channels': 26541, 'capacity_btc': 3184.68372454, 'degree1_nodes': 4189, 'degree1_share': 0.5554229647308406}  prep 2.1s
+5 tasks to run
+done tx5k_a250k_mpp16_s101 146.6s
+done tx5k_a250k_mpp16_s102 148.7s
+done tx5k_a250k_mpp16_s103 147.5s
+done tx5k_a250k_mpp16_s104 148.5s
+done tx5k_a250k_mpp16_s105 139.9s
+all done in 436.2s
+snapshot {'nodes': 7542, 'channels': 24438, 'raw_channels': 26541, 'capacity_btc': 3184.68372454, 'degree1_nodes': 4189, 'degree1_share': 0.5554229647308406}  prep 0.2s
+5 tasks to run
+done tx5k_a250k_mpp16_s106 138.7s
+done tx5k_a250k_mpp16_s107 138.9s
+done tx5k_a250k_mpp16_s108 128.0s
+done tx5k_a250k_mpp16_s109 131.5s
+done tx5k_a250k_mpp16_s110 134.5s
+all done in 401.4s
