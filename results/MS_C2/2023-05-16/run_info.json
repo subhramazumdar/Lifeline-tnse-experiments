@@ -1,0 +1,52 @@
+{
+ "config": {
+  "description": "Add-on to MS.json (28 Dec 2026, after the main results, at Reviewer 2's request R2.2): the random-pair control C2 on the same snapshots, seeds, n grid, budget and workloads; Base is recomputed and must equal MS.json's",
+  "budget_sat": 600000000,
+  "main_rule": "eigenvector",
+  "require_policy": true,
+  "n_grid": [
+   500,
+   1000,
+   2000,
+   4000,
+   6400
+  ],
+  "arms": [
+   "c2_random_pairs"
+  ],
+  "rules_n": [],
+  "rules": [],
+  "seeds": [
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110
+  ],
+  "conditions": [
+   {
+    "cid": 1,
+    "name": "tx5k_a250k",
+    "n_tx": 5000,
+    "a_max": 250000
+   }
+  ],
+  "references": false,
+  "prop5_dump": false,
+  "snapshot_name": "gossip.json"
+ },
+ "snapshot": {
+  "nodes": 14894,
+  "channels": 63861,
+  "raw_channels": 68315,
+  "capacity_btc": 5295.3734919,
+  "degree1_nodes": 6476,
+  "degree1_share": 0.4348059621324023
+ },
+ "snapshot_path": "<snapshots>/redl/raw2023/2023-05-16/gossip.json"
+}

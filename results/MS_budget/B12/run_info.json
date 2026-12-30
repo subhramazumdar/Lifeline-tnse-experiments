@@ -1,0 +1,59 @@
+{
+ "config": {
+  "main_rule": "eigenvector",
+  "require_policy": true,
+  "seeds": [
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110
+  ],
+  "description": "Budget B = 12 BTC",
+  "budget_sat": 1200000000,
+  "n_grid": [
+   1000,
+   2000,
+   4000,
+   8000,
+   12000
+  ],
+  "arms": [
+   "lifeline",
+   "c1_splice"
+  ],
+  "rules_n": [
+   1000,
+   2000,
+   4000,
+   8000,
+   12000
+  ],
+  "rules": [
+   "triangle"
+  ],
+  "conditions": [
+   {
+    "cid": 1,
+    "name": "tx5k_a250k",
+    "n_tx": 5000,
+    "a_max": 250000
+   }
+  ],
+  "snapshot_name": "gossip.json"
+ },
+ "snapshot": {
+  "nodes": 14894,
+  "channels": 63861,
+  "raw_channels": 68315,
+  "capacity_btc": 5295.3734919,
+  "degree1_nodes": 6476,
+  "degree1_share": 0.4348059621324023
+ },
+ "snapshot_path": "<snapshots>/raw2023/2023-05-16/gossip.json"
+}

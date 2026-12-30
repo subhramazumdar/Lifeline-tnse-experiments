@@ -1,0 +1,40 @@
+{
+ "description": "Fresh-seed test (plan results/MS_v2_plan.md, 29 Dec 2026): Hybrid (f = 1/8, chosen on 2020), Adaptive-random and the main arms on seeds 111-120 (seeds 111-115 only, plan amendment 3)",
+ "budget_sat": 600000000,
+ "main_rule": "eigenvector",
+ "require_policy": true,
+ "n_grid": [
+  1000,
+  2000,
+  4000
+ ],
+ "arms": [
+  "lifeline",
+  "c1_splice",
+  "c3_random_partner",
+  "adaptive",
+  "adaptive_random",
+  "hybrid"
+ ],
+ "rules_n": [],
+ "rules": [],
+ "seeds": [
+  111,
+  112,
+  113,
+  114,
+  115
+ ],
+ "conditions": [
+  {
+   "cid": 1,
+   "name": "tx5k_a250k",
+   "n_tx": 5000,
+   "a_max": 250000
+  }
+ ],
+ "references": false,
+ "prop5_dump": false,
+ "dump_channels": true,
+ "hybrid_share": 0.125
+}

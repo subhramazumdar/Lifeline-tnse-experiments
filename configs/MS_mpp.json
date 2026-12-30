@@ -1,0 +1,51 @@
+{
+ "description": "Split payments (plan results/MS_v2_plan.md, part 2, 29 Dec 2026): MS.json design plus Hybrid, up to 16 parts of at least 10,000 sat, seeds 101-105",
+ "budget_sat": 600000000,
+ "main_rule": "eigenvector",
+ "require_policy": true,
+ "n_grid": [
+  500,
+  1000,
+  2000,
+  4000,
+  6400
+ ],
+ "arms": [
+  "lifeline",
+  "c1_splice",
+  "c3_random_partner",
+  "adaptive",
+  "hybrid"
+ ],
+ "rules_n": [
+  500,
+  1000,
+  2000,
+  4000,
+  6400
+ ],
+ "rules": [
+  "triangle"
+ ],
+ "seeds": [
+  101,
+  102,
+  103,
+  104,
+  105
+ ],
+ "conditions": [
+  {
+   "cid": 1,
+   "name": "tx5k_a250k_mpp16",
+   "n_tx": 5000,
+   "a_max": 250000,
+   "max_parts": 16,
+   "min_part": 10000
+  }
+ ],
+ "references": false,
+ "prop5_dump": false,
+ "dump_channels": true,
+ "hybrid_share": 0.125
+}

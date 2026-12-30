@@ -1,0 +1,13 @@
+snapshot {'nodes': 11667, 'channels': 38693, 'raw_channels': 41435, 'capacity_btc': 5527.84067754, 'degree1_nodes': 6868, 'degree1_share': 0.5886688951744236}  prep 3.5s
+10 tasks to run
+done tx5k_a250k_mpp16_s102 44.6s
+done tx5k_a250k_mpp16_s101 45.6s
+done tx5k_a250k_mpp16_s103 44.7s
+done tx5k_a250k_mpp16_s104 44.6s
+done tx5k_a250k_mpp16_s105 44.0s
+done tx5k_a250k_mpp16_s106 43.5s
+done tx5k_a250k_mpp16_s108 43.3s
+done tx5k_a250k_mpp16_s107 44.9s
+done tx5k_a250k_mpp16_s109 42.8s
+done tx5k_a250k_mpp16_s110 44.4s
+all done in 226.2s

@@ -1,0 +1,6 @@
+2023: left out (arm, n) [('target_pairs', 6400)]: not run on every snapshot of the year
+2023: 3 snapshots ['2023-05-16', '2023-08-10', '2023-11-25']; 420 rows; mean nodes 10,680, single-channel share 39.2%
+2024: 3 snapshots ['2024-01-02', '2024-03-16', '2024-11-25']; 420 rows; mean nodes 9,457, single-channel share 42.7%
+2025: 3 snapshots ['2025-01-16', '2025-05-25', '2025-11-25']; 420 rows; mean nodes 11,319, single-channel share 53.0%
+2026: left out (arm, n) [('target_pairs', 4000)]: not run on every snapshot of the year
+2026: 3 snapshots ['2026-01-15', '2026-05-25', '2026-11-15']; 410 rows; mean nodes 10,287, single-channel share 58.1%

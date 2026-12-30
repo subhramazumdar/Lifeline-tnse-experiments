@@ -1,0 +1,55 @@
+{
+ "config": {
+  "description": "Add-on to MS.json (29 Dec 2026, to complete Table VII): Hybrid (f = 1/8) and T2 on the same 12 snapshots, seeds, n grid, budget, balances and workloads; Base is recomputed and must equal MS.json's",
+  "budget_sat": 600000000,
+  "main_rule": "eigenvector",
+  "require_policy": true,
+  "n_grid": [
+   500,
+   1000,
+   2000,
+   4000,
+   6400
+  ],
+  "arms": [
+   "hybrid",
+   "target_pairs"
+  ],
+  "rules_n": [],
+  "rules": [],
+  "seeds": [
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110
+  ],
+  "conditions": [
+   {
+    "cid": 1,
+    "name": "tx5k_a250k",
+    "n_tx": 5000,
+    "a_max": 250000
+   }
+  ],
+  "references": false,
+  "prop5_dump": false,
+  "hybrid_share": 0.125,
+  "dump_channels": true,
+  "snapshot_name": "LN_bdl_2026-05-25.json"
+ },
+ "snapshot": {
+  "nodes": 11652,
+  "channels": 38257,
+  "raw_channels": 41069,
+  "capacity_btc": 4900.34724669,
+  "degree1_nodes": 6975,
+  "degree1_share": 0.5986096807415036
+ },
+ "snapshot_path": "<snapshots>/LN_bdl_2026-05-25.json"
+}

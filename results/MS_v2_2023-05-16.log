@@ -1,0 +1,23 @@
+snapshot {'nodes': 14894, 'channels': 63861, 'raw_channels': 68315, 'capacity_btc': 5295.3734919, 'degree1_nodes': 6476, 'degree1_share': 0.4348059621324023}  prep 6.2s
+10 tasks to run
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 856, in next
+    item = self._items.popleft()
+IndexError: pop from an empty deque
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "scripts/run.py", line 84, in <module>
+    main()
+    ~~~~^^
+  File "scripts/run.py", line 78, in main
+    for tag, dt in pool.imap_unordered(_task, tasks):
+                   ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 861, in next
+    self._cond.wait(timeout)
+    ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/usr/local/lib/python3.13/threading.py", line 359, in wait
+    waiter.acquire()
+    ~~~~~~~~~~~~~~^^
+KeyboardInterrupt

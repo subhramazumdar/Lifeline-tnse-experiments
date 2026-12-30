@@ -1,0 +1,57 @@
+{
+ "config": {
+  "description": "Add-on to MS_mpp_full.json (29 Dec 2026, to complete Table VII): Hybrid (f = 1/8) and T2 with split payments, 12 snapshots, seeds 101-110",
+  "budget_sat": 600000000,
+  "main_rule": "eigenvector",
+  "require_policy": true,
+  "n_grid": [
+   500,
+   1000,
+   2000,
+   4000,
+   6400
+  ],
+  "arms": [
+   "hybrid",
+   "target_pairs"
+  ],
+  "rules_n": [],
+  "rules": [],
+  "seeds": [
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110
+  ],
+  "conditions": [
+   {
+    "cid": 1,
+    "name": "tx5k_a250k_mpp16",
+    "n_tx": 5000,
+    "a_max": 250000,
+    "max_parts": 16,
+    "min_part": 10000
+   }
+  ],
+  "references": false,
+  "prop5_dump": false,
+  "hybrid_share": 0.125,
+  "dump_channels": true,
+  "snapshot_name": "LN_bdl_2024-03-16.json"
+ },
+ "snapshot": {
+  "nodes": 8137,
+  "channels": 35691,
+  "raw_channels": 38203,
+  "capacity_btc": 4090.28559229,
+  "degree1_nodes": 3248,
+  "degree1_share": 0.39916431117119333
+ },
+ "snapshot_path": "<snapshots>/LN_bdl_2024-03-16.json"
+}

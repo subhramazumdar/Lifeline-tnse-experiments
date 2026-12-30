@@ -1,0 +1,37 @@
+{
+ "description": "Split payments (plan results/MS_v2_plan.md, part 2), added 29 Dec 2026 after the first split-payment snapshot: the random-pair control C2 under split payments, seeds 101-105, same balances and workloads",
+ "budget_sat": 600000000,
+ "main_rule": "eigenvector",
+ "require_policy": true,
+ "n_grid": [
+  500,
+  1000,
+  2000,
+  4000,
+  6400
+ ],
+ "arms": [
+  "c2_random_pairs"
+ ],
+ "rules_n": [],
+ "rules": [],
+ "seeds": [
+  101,
+  102,
+  103,
+  104,
+  105
+ ],
+ "conditions": [
+  {
+   "cid": 1,
+   "name": "tx5k_a250k_mpp16",
+   "n_tx": 5000,
+   "a_max": 250000,
+   "max_parts": 16,
+   "min_part": 10000
+  }
+ ],
+ "references": false,
+ "prop5_dump": false
+}

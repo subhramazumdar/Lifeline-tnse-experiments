@@ -1,0 +1,40 @@
+{
+ "main_rule": "eigenvector",
+ "require_policy": true,
+ "seeds": [
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110
+ ],
+ "description": "Partner rules at n = 2000 (Lifeline's best n on every MS snapshot), B = 6 BTC",
+ "budget_sat": 600000000,
+ "n_grid": [],
+ "arms": [],
+ "rules_n": [
+  2000
+ ],
+ "rules": [
+  "eigenvector",
+  "degree",
+  "betweenness",
+  "cycle_gain",
+  "widest",
+  "triangle",
+  "random"
+ ],
+ "conditions": [
+  {
+   "cid": 1,
+   "name": "tx5k_a250k",
+   "n_tx": 5000,
+   "a_max": 250000
+  }
+ ]
+}

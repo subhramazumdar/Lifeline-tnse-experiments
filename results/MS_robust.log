@@ -1,0 +1,33 @@
+snapshot {'nodes': 14894, 'channels': 63861, 'raw_channels': 68315, 'capacity_btc': 5295.3734919, 'degree1_nodes': 6476, 'degree1_share': 0.4348059621324023}  prep 6.8s
+30 tasks to run
+done lognormal_amounts_s101 202.3s
+done lognormal_amounts_s102 217.4s
+done lognormal_amounts_s104 200.6s
+done lognormal_amounts_s103 230.6s
+done lognormal_amounts_s105 205.2s
+done lognormal_amounts_s106 213.6s
+done lognormal_amounts_s107 230.0s
+done lognormal_amounts_s108 263.5s
+done lognormal_amounts_s109 202.9s
+done lognormal_amounts_s110 254.5s
+done degree_endpoints_s101 159.0s
+done degree_endpoints_s102 128.9s
+done degree_endpoints_s103 172.6s
+done degree_endpoints_s104 127.3s
+done degree_endpoints_s105 127.4s
+done degree_endpoints_s106 127.5s
+done degree_endpoints_s107 138.4s
+done degree_endpoints_s108 181.9s
+done degree_endpoints_s109 192.9s
+done degree_endpoints_s110 143.0s
+done uniform_balances_s101 274.3s
+done uniform_balances_s102 279.7s
+done uniform_balances_s103 298.0s
+done uniform_balances_s104 287.1s
+done uniform_balances_s105 216.7s
+done uniform_balances_s106 263.5s
+done uniform_balances_s108 193.9s
+done uniform_balances_s107 283.5s
+done uniform_balances_s110 195.4s
+done uniform_balances_s109 271.8s
+all done in 3175.8s

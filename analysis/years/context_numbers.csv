@@ -1,0 +1,117 @@
+year,mode,quantity,arm,value
+2023,,budget share of network capacity (%),,0.1322350989810661
+2023,single,gain over Base (pp),c1_splice,6.750000000000014
+2023,single,share of Base's failed payments removed (%),c1_splice,16.154251160712892
+2023,single,gain over Base (pp),lifeline,6.325333333333333
+2023,single,share of Base's failed payments removed (%),lifeline,15.137929383984556
+2023,single,gain over Base (pp),adaptive,7.396000000000001
+2023,single,share of Base's failed payments removed (%),adaptive,17.70027282735294
+2023,single,gain over Base (pp),c3_random_partner,7.218666666666664
+2023,single,share of Base's failed payments removed (%),c3_random_partner,17.275874722785066
+2023,single,gain over Base (pp),c2_random_pairs,5.498666666666658
+2023,single,share of Base's failed payments removed (%),c2_random_pairs,13.159532204795996
+2023,single,gain over Base (pp),ideal,8.712666666666664
+2023,single,share of Base's failed payments removed (%),ideal,20.851348979689515
+2023,split,gain over Base (pp),c1_splice,6.798000000000009
+2023,split,share of Base's failed payments removed (%),c1_splice,16.78933069893803
+2023,split,gain over Base (pp),lifeline,7.759333333333338
+2023,split,share of Base's failed payments removed (%),lifeline,19.163579484646423
+2023,split,gain over Base (pp),adaptive,7.873333333333328
+2023,split,share of Base's failed payments removed (%),adaptive,19.445130484893376
+2023,split,gain over Base (pp),c3_random_partner,10.157999999999994
+2023,split,share of Base's failed payments removed (%),c3_random_partner,25.087675969375137
+2023,split,gain over Base (pp),c2_random_pairs,9.354666666666667
+2023,split,share of Base's failed payments removed (%),c2_random_pairs,23.10364699102659
+2024,,budget share of network capacity (%),,0.13101339786257196
+2024,single,gain over Base (pp),c1_splice,7.285333333333341
+2024,single,share of Base's failed payments removed (%),c1_splice,17.11350538712104
+2024,single,gain over Base (pp),lifeline,6.9893333333333345
+2024,single,share of Base's failed payments removed (%),lifeline,16.41819092959158
+2024,single,gain over Base (pp),adaptive,8.153333333333336
+2024,single,share of Base's failed payments removed (%),adaptive,19.152468053119524
+2024,single,gain over Base (pp),c3_random_partner,8.102666666666664
+2024,single,share of Base's failed payments removed (%),c3_random_partner,19.03345026309195
+2024,single,gain over Base (pp),c2_random_pairs,6.277999999999992
+2024,single,share of Base's failed payments removed (%),c2_random_pairs,14.74724379854671
+2024,single,gain over Base (pp),ideal,9.522000000000006
+2024,single,share of Base's failed payments removed (%),ideal,22.3675144074167
+2024,split,gain over Base (pp),c1_splice,7.2806666666666615
+2024,split,share of Base's failed payments removed (%),c1_splice,17.517323238804046
+2024,split,gain over Base (pp),lifeline,8.535999999999987
+2024,split,share of Base's failed payments removed (%),lifeline,20.537662004362865
+2024,split,gain over Base (pp),adaptive,8.661999999999992
+2024,split,share of Base's failed payments removed (%),adaptive,20.840818683433834
+2024,split,gain over Base (pp),c3_random_partner,11.170666666666662
+2024,split,share of Base's failed payments removed (%),c3_random_partner,26.87668420377261
+2024,split,gain over Base (pp),c2_random_pairs,10.59666666666665
+2024,split,share of Base's failed payments removed (%),c2_random_pairs,25.49563711022709
+2025,,budget share of network capacity (%),,0.1253376114833426
+2025,single,gain over Base (pp),c1_splice,7.116000000000007
+2025,single,share of Base's failed payments removed (%),c1_splice,12.203459590474132
+2025,single,gain over Base (pp),lifeline,6.779333333333341
+2025,single,share of Base's failed payments removed (%),lifeline,11.626098985903267
+2025,single,gain over Base (pp),adaptive,7.8400000000000105
+2025,single,share of Base's failed payments removed (%),adaptive,13.445070712382973
+2025,single,gain over Base (pp),c3_random_partner,7.2280000000000015
+2025,single,share of Base's failed payments removed (%),c3_random_partner,12.395532029222451
+2025,single,gain over Base (pp),c2_random_pairs,6.2379999999999995
+2025,single,share of Base's failed payments removed (%),c2_random_pairs,10.697748865286336
+2025,single,gain over Base (pp),ideal,8.021333333333338
+2025,single,share of Base's failed payments removed (%),ideal,13.756045137023113
+2025,split,gain over Base (pp),c1_splice,7.196000000000005
+2025,split,share of Base's failed payments removed (%),c1_splice,12.531927738819494
+2025,split,gain over Base (pp),lifeline,8.107333333333337
+2025,split,share of Base's failed payments removed (%),lifeline,14.11902661031905
+2025,split,gain over Base (pp),adaptive,8.247333333333344
+2025,split,share of Base's failed payments removed (%),adaptive,14.362838434031506
+2025,split,gain over Base (pp),c3_random_partner,11.539333333333339
+2025,split,share of Base's failed payments removed (%),c3_random_partner,20.0958993173269
+2025,split,gain over Base (pp),c2_random_pairs,11.045333333333339
+2025,split,share of Base's failed payments removed (%),c2_random_pairs,19.23559188222729
+2026,,budget share of network capacity (%),,0.13222779487255654
+2026,single,gain over Base (pp),c1_splice,8.550000000000004
+2026,single,share of Base's failed payments removed (%),c1_splice,13.074060859371023
+2026,single,gain over Base (pp),lifeline,7.932000000000002
+2026,single,share of Base's failed payments removed (%),lifeline,12.129058565676132
+2026,single,gain over Base (pp),adaptive,9.109333333333332
+2026,single,share of Base's failed payments removed (%),adaptive,13.92935419746164
+2026,single,gain over Base (pp),c3_random_partner,8.295333333333325
+2026,single,share of Base's failed payments removed (%),c3_random_partner,12.684642438452506
+2026,single,gain over Base (pp),c2_random_pairs,7.3246666666666655
+2026,single,share of Base's failed payments removed (%),c2_random_pairs,11.200366991182015
+2026,single,gain over Base (pp),ideal,6.5760000000000005
+2026,single,share of Base's failed payments removed (%),ideal,10.055558387277639
+2026,split,gain over Base (pp),c1_splice,8.651999999999994
+2026,split,share of Base's failed payments removed (%),c1_splice,13.410765399439917
+2026,split,gain over Base (pp),lifeline,9.250666666666667
+2026,split,share of Base's failed payments removed (%),lifeline,14.338710177425522
+2026,split,gain over Base (pp),adaptive,9.564666666666675
+2026,split,share of Base's failed payments removed (%),adaptive,14.825416180132901
+2026,split,gain over Base (pp),c3_random_partner,13.68333333333333
+2026,split,share of Base's failed payments removed (%),c3_random_partner,21.209428249615076
+2026,split,gain over Base (pp),c2_random_pairs,13.128666666666675
+2026,split,share of Base's failed payments removed (%),c2_random_pairs,20.349684312773203
+2023,single,gain on the targets' own payments at n=1000 (pp),C1,27.864347826086966
+2023,single,gain on the targets' own payments at n=1000 (pp),C3,26.66782608695653
+2023,single,gain on the targets' own payments at n=1000 (pp),Lifeline,31.6313043478261
+2023,single,gain on the targets' own payments at n=2000 (pp),C1,18.547776813894682
+2023,single,gain on the targets' own payments at n=2000 (pp),C3,16.041270603001163
+2023,single,gain on the targets' own payments at n=2000 (pp),Lifeline,16.906919655216967
+2024,single,gain on the targets' own payments at n=1000 (pp),C1,27.67845491321938
+2024,single,gain on the targets' own payments at n=1000 (pp),C3,26.748662403758324
+2024,single,gain on the targets' own payments at n=1000 (pp),Lifeline,31.76954195484798
+2024,single,gain on the targets' own payments at n=2000 (pp),C1,18.749567623659633
+2024,single,gain on the targets' own payments at n=2000 (pp),C3,16.68799723279142
+2024,single,gain on the targets' own payments at n=2000 (pp),Lifeline,17.450709097198207
+2025,single,gain on the targets' own payments at n=1000 (pp),C1,29.88832327058916
+2025,single,gain on the targets' own payments at n=1000 (pp),C3,23.965115820212304
+2025,single,gain on the targets' own payments at n=1000 (pp),Lifeline,33.4122568170159
+2025,single,gain on the targets' own payments at n=2000 (pp),C1,21.932417071406434
+2025,single,gain on the targets' own payments at n=2000 (pp),C3,16.85646378009714
+2025,single,gain on the targets' own payments at n=2000 (pp),Lifeline,20.210809135062522
+2026,single,gain on the targets' own payments at n=1000 (pp),C1,31.4238952536825
+2026,single,gain on the targets' own payments at n=1000 (pp),C3,23.66890691924645
+2026,single,gain on the targets' own payments at n=1000 (pp),Lifeline,34.1888080231222
+2026,single,gain on the targets' own payments at n=2000 (pp),C1,23.10594210632856
+2026,single,gain on the targets' own payments at n=2000 (pp),C3,17.51347969304945
+2026,single,gain on the targets' own payments at n=2000 (pp),Lifeline,21.3963673837434

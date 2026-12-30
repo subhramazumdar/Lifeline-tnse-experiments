@@ -1,0 +1,54 @@
+{
+ "description": "Split payments on the full design (29 Dec 2026, after the four-snapshot runs; README_RESULTS.md): MS.json arms, triangle rule, 12 snapshots, seeds 101-110, same balances, workloads, targets and partners as MS.json. Hybrid is left out (tested separately); the four snapshots run earlier with seeds 101-105 also have Hybrid rows.",
+ "budget_sat": 600000000,
+ "main_rule": "eigenvector",
+ "require_policy": true,
+ "n_grid": [
+  500,
+  1000,
+  2000,
+  4000,
+  6400
+ ],
+ "arms": [
+  "lifeline",
+  "c1_splice",
+  "c3_random_partner",
+  "adaptive"
+ ],
+ "rules_n": [
+  500,
+  1000,
+  2000,
+  4000,
+  6400
+ ],
+ "rules": [
+  "triangle"
+ ],
+ "seeds": [
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110
+ ],
+ "conditions": [
+  {
+   "cid": 1,
+   "name": "tx5k_a250k_mpp16",
+   "n_tx": 5000,
+   "a_max": 250000,
+   "max_parts": 16,
+   "min_part": 10000
+  }
+ ],
+ "references": false,
+ "prop5_dump": false,
+ "dump_channels": true
+}

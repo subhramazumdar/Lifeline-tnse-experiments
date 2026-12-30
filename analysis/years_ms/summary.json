@@ -1,0 +1,354 @@
+{
+ "snapshots": {
+  "2023": {
+   "nodes": 10680,
+   "channels": 48083,
+   "raw_channels": 51434.0,
+   "capacity_btc": 4537.37324374,
+   "degree1_nodes": 4278,
+   "degree1_share": 0.392194194236102,
+   "members": [
+    "2023-05-16",
+    "2023-08-10",
+    "2023-11-25"
+   ],
+   "per_member": {
+    "2023-05-16": {
+     "nodes": 14894,
+     "channels": 63861,
+     "raw_channels": 68315,
+     "capacity_btc": 5295.3734919,
+     "degree1_nodes": 6476,
+     "degree1_share": 0.4348059621324023
+    },
+    "2023-08-10": {
+     "nodes": 8705,
+     "channels": 39860,
+     "raw_channels": 42366,
+     "capacity_btc": 3628.35051878,
+     "degree1_nodes": 3208,
+     "degree1_share": 0.368523836875359
+    },
+    "2023-11-25": {
+     "nodes": 8442,
+     "channels": 40527,
+     "raw_channels": 43621,
+     "capacity_btc": 4688.39572054,
+     "degree1_nodes": 3151,
+     "degree1_share": 0.3732527837005449
+    }
+   },
+   "seeds_done": 10
+  },
+  "2024": {
+   "nodes": 9457,
+   "channels": 39239,
+   "raw_channels": 42194.666666666664,
+   "capacity_btc": 4579.684290223333,
+   "degree1_nodes": 4119,
+   "degree1_share": 0.4274314457455634,
+   "members": [
+    "2024-01-02",
+    "2024-03-16",
+    "2024-11-25"
+   ],
+   "per_member": {
+    "2024-01-02": {
+     "nodes": 8520,
+     "channels": 39232,
+     "raw_channels": 42174,
+     "capacity_btc": 4369.09589585,
+     "degree1_nodes": 3293,
+     "degree1_share": 0.3865023474178404
+    },
+    "2024-03-16": {
+     "nodes": 8137,
+     "channels": 35691,
+     "raw_channels": 38203,
+     "capacity_btc": 4090.28559229,
+     "degree1_nodes": 3248,
+     "degree1_share": 0.39916431117119333
+    },
+    "2024-11-25": {
+     "nodes": 11713,
+     "channels": 42794,
+     "raw_channels": 46207,
+     "capacity_btc": 5279.67138253,
+     "degree1_nodes": 5817,
+     "degree1_share": 0.49662767864765645
+    }
+   },
+   "seeds_done": 10
+  },
+  "2025": {
+   "nodes": 11319,
+   "channels": 39603,
+   "raw_channels": 42458.666666666664,
+   "capacity_btc": 4787.070639843333,
+   "degree1_nodes": 6011,
+   "degree1_share": 0.5298872804927784,
+   "members": [
+    "2025-01-16",
+    "2025-05-25",
+    "2025-11-25"
+   ],
+   "per_member": {
+    "2025-01-16": {
+     "nodes": 11379,
+     "channels": 41200,
+     "raw_channels": 44412,
+     "capacity_btc": 5117.51298667,
+     "degree1_nodes": 5674,
+     "degree1_share": 0.49863784163810526
+    },
+    "2025-05-25": {
+     "nodes": 10770,
+     "channels": 38187,
+     "raw_channels": 40926,
+     "capacity_btc": 4306.22842173,
+     "degree1_nodes": 5441,
+     "degree1_share": 0.5051996285979573
+    },
+    "2025-11-25": {
+     "nodes": 11809,
+     "channels": 39422,
+     "raw_channels": 42038,
+     "capacity_btc": 4937.47051113,
+     "degree1_nodes": 6918,
+     "degree1_share": 0.5858243712422728
+    }
+   },
+   "seeds_done": 10
+  },
+  "2026": {
+   "nodes": 10287,
+   "channels": 33796,
+   "raw_channels": 36348.333333333336,
+   "capacity_btc": 4537.623882923333,
+   "degree1_nodes": 6011,
+   "degree1_share": 0.5809005135489226,
+   "members": [
+    "2026-01-15",
+    "2026-05-25",
+    "2026-11-15"
+   ],
+   "per_member": {
+    "2026-01-15": {
+     "nodes": 11667,
+     "channels": 38693,
+     "raw_channels": 41435,
+     "capacity_btc": 5527.84067754,
+     "degree1_nodes": 6868,
+     "degree1_share": 0.5886688951744236
+    },
+    "2026-05-25": {
+     "nodes": 11652,
+     "channels": 38257,
+     "raw_channels": 41069,
+     "capacity_btc": 4900.34724669,
+     "degree1_nodes": 6975,
+     "degree1_share": 0.5986096807415036
+    },
+    "2026-11-15": {
+     "nodes": 7542,
+     "channels": 24438,
+     "raw_channels": 26541,
+     "capacity_btc": 3184.68372454,
+     "degree1_nodes": 4189,
+     "degree1_share": 0.5554229647308406
+    }
+   },
+   "seeds_done": 10
+  }
+ },
+ "out_of_sample": [
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "in_sample": [],
+ "partial_graphs": [],
+ "pooled": [
+  {
+   "comparison": "lifeline - triangle",
+   "tag": "P1",
+   "snapshots": 4,
+   "mean_pp": 0.72,
+   "lo_over_snapshots": 0.52,
+   "hi_over_snapshots": 0.92,
+   "wilcoxon_p_all_pairs": 3.563082700136926e-08,
+   "n_pairs": 40,
+   "snapshots_where_positive": 4,
+   "holm_p": 7.126165400273852e-08
+  },
+  {
+   "comparison": "adaptive - c1_splice",
+   "tag": "P2",
+   "snapshots": 4,
+   "mean_pp": 0.7,
+   "lo_over_snapshots": 0.49,
+   "hi_over_snapshots": 0.91,
+   "wilcoxon_p_all_pairs": 1.8189894035458565e-12,
+   "n_pairs": 40,
+   "snapshots_where_positive": 4,
+   "holm_p": 5.4569682106375694e-12
+  },
+  {
+   "comparison": "lifeline - c1_splice",
+   "tag": "P3",
+   "snapshots": 4,
+   "mean_pp": -0.42,
+   "lo_over_snapshots": -0.65,
+   "hi_over_snapshots": -0.19,
+   "wilcoxon_p_all_pairs": 5.249433601549284e-08,
+   "n_pairs": 40,
+   "snapshots_where_positive": 0,
+   "holm_p": 7.126165400273852e-08
+  },
+  {
+   "comparison": "lifeline - c3_random_partner",
+   "tag": "S",
+   "snapshots": 4,
+   "mean_pp": -0.7,
+   "lo_over_snapshots": -1.27,
+   "hi_over_snapshots": -0.13,
+   "wilcoxon_p_all_pairs": 3.5668648332760216e-08,
+   "n_pairs": 40,
+   "snapshots_where_positive": 0,
+   "holm_p": NaN
+  },
+  {
+   "comparison": "adaptive - lifeline",
+   "tag": "S",
+   "snapshots": 4,
+   "mean_pp": 1.12,
+   "lo_over_snapshots": 1.02,
+   "hi_over_snapshots": 1.22,
+   "wilcoxon_p_all_pairs": 3.568126323893353e-08,
+   "n_pairs": 40,
+   "snapshots_where_positive": 4,
+   "holm_p": NaN
+  },
+  {
+   "comparison": "triangle - c1_splice",
+   "tag": "S",
+   "snapshots": 4,
+   "mean_pp": -1.14,
+   "lo_over_snapshots": -1.29,
+   "hi_over_snapshots": -0.99,
+   "wilcoxon_p_all_pairs": 3.559304072927713e-08,
+   "n_pairs": 40,
+   "snapshots_where_positive": 0,
+   "holm_p": NaN
+  },
+  {
+   "comparison": "c1_splice - base",
+   "tag": "S",
+   "snapshots": 4,
+   "mean_pp": 7.43,
+   "lo_over_snapshots": 6.18,
+   "hi_over_snapshots": 8.67,
+   "wilcoxon_p_all_pairs": 3.5668648332760216e-08,
+   "n_pairs": 40,
+   "snapshots_where_positive": 4,
+   "holm_p": NaN
+  },
+  {
+   "comparison": "lifeline - base",
+   "tag": "S",
+   "snapshots": 4,
+   "mean_pp": 7.01,
+   "lo_over_snapshots": 5.93,
+   "hi_over_snapshots": 8.08,
+   "wilcoxon_p_all_pairs": 3.568126323893353e-08,
+   "n_pairs": 40,
+   "snapshots_where_positive": 4,
+   "holm_p": NaN
+  },
+  {
+   "comparison": "triangle - base",
+   "tag": "S",
+   "snapshots": 4,
+   "mean_pp": 6.29,
+   "lo_over_snapshots": 5.15,
+   "hi_over_snapshots": 7.43,
+   "wilcoxon_p_all_pairs": 3.565603732512115e-08,
+   "n_pairs": 40,
+   "snapshots_where_positive": 4,
+   "holm_p": NaN
+  },
+  {
+   "comparison": "adaptive - base",
+   "tag": "S",
+   "snapshots": 4,
+   "mean_pp": 8.12,
+   "lo_over_snapshots": 6.97,
+   "hi_over_snapshots": 9.28,
+   "wilcoxon_p_all_pairs": 1.8189894035458565e-12,
+   "n_pairs": 40,
+   "snapshots_where_positive": 4,
+   "holm_p": NaN
+  },
+  {
+   "comparison": "lifeline - c2_random_pairs",
+   "tag": "S",
+   "snapshots": 4,
+   "mean_pp": 0.67,
+   "lo_over_snapshots": 0.47,
+   "hi_over_snapshots": 0.87,
+   "wilcoxon_p_all_pairs": 1.8189894035458565e-12,
+   "n_pairs": 40,
+   "snapshots_where_positive": 4,
+   "holm_p": NaN
+  },
+  {
+   "comparison": "c1_splice - c2_random_pairs",
+   "tag": "S",
+   "snapshots": 4,
+   "mean_pp": 1.09,
+   "lo_over_snapshots": 0.81,
+   "hi_over_snapshots": 1.38,
+   "wilcoxon_p_all_pairs": 3.568126323893353e-08,
+   "n_pairs": 40,
+   "snapshots_where_positive": 4,
+   "holm_p": NaN
+  },
+  {
+   "comparison": "adaptive - c2_random_pairs",
+   "tag": "S",
+   "snapshots": 4,
+   "mean_pp": 1.79,
+   "lo_over_snapshots": 1.58,
+   "hi_over_snapshots": 2.0,
+   "wilcoxon_p_all_pairs": 3.568126323893353e-08,
+   "n_pairs": 40,
+   "snapshots_where_positive": 4,
+   "holm_p": NaN
+  },
+  {
+   "comparison": "c3_random_partner - c2_random_pairs",
+   "tag": "S",
+   "snapshots": 4,
+   "mean_pp": 1.38,
+   "lo_over_snapshots": 0.65,
+   "hi_over_snapshots": 2.11,
+   "wilcoxon_p_all_pairs": 3.568126323893353e-08,
+   "n_pairs": 40,
+   "snapshots_where_positive": 4,
+   "holm_p": NaN
+  },
+  {
+   "comparison": "c2_random_pairs - base",
+   "tag": "S",
+   "snapshots": 4,
+   "mean_pp": 6.33,
+   "lo_over_snapshots": 5.14,
+   "hi_over_snapshots": 7.53,
+   "wilcoxon_p_all_pairs": 1.8189894035458565e-12,
+   "n_pairs": 40,
+   "snapshots_where_positive": 4,
+   "holm_p": NaN
+  }
+ ]
+}

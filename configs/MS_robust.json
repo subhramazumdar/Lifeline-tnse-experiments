@@ -1,0 +1,60 @@
+{
+ "main_rule": "eigenvector",
+ "require_policy": true,
+ "seeds": [
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110
+ ],
+ "description": "Robustness: log-normal amounts, degree-weighted endpoints, uniform balance prior; B = 6 BTC",
+ "budget_sat": 600000000,
+ "n_grid": [
+  500,
+  1000,
+  2000,
+  4000
+ ],
+ "arms": [
+  "lifeline",
+  "c1_splice"
+ ],
+ "rules_n": [
+  500,
+  1000,
+  2000,
+  4000
+ ],
+ "rules": [
+  "triangle"
+ ],
+ "conditions": [
+  {
+   "cid": 11,
+   "name": "lognormal_amounts",
+   "n_tx": 5000,
+   "a_max": 250000,
+   "amount": "lognormal"
+  },
+  {
+   "cid": 12,
+   "name": "degree_endpoints",
+   "n_tx": 5000,
+   "a_max": 250000,
+   "endpoints": "degree"
+  },
+  {
+   "cid": 13,
+   "name": "uniform_balances",
+   "n_tx": 5000,
+   "a_max": 250000,
+   "prior": "uniform"
+  }
+ ]
+}
